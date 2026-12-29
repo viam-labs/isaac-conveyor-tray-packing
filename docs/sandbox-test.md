@@ -190,3 +190,5 @@ From a clean export of this repository, with only `requirements.txt` installed, 
 |---|---|
 | `scripts/line.py --minutes 3` | 155 parts and 14 trays fed, 146 parts back in the bin, 7 trays out; real-time factor 1.00 |
 | `scripts/stills.py` for a minute beside it | 40 infeed, 4 tray, 4 packed pictures; real-time factor 0.97 mean, 0.94 lowest |
+
+After the asset file was made public, a machine in a second organization was given the same `machine.json` and started: it downloaded the file and `scripts/line.py --minutes 2` fed 103 parts and 9 trays at a real-time factor of 1.00. So the config works from an organization that does not own the file.
