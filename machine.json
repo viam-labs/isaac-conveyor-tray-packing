@@ -1,0 +1,1434 @@
+{
+ "modules": [
+  {
+   "type": "registry",
+   "name": "isaac-sim",
+   "module_id": "viam-labs:isaac-sim",
+   "version": "0.0.8",
+   "first_run_timeout": "2h0m0s"
+  }
+ ],
+ "packages": [
+  {
+   "name": "conveyor-tray-packing-assets",
+   "package": "5abeed3c-7781-4841-997c-21dacf8f9837/conveyor-tray-packing-assets",
+   "type": "archive",
+   "version": "1.0.0"
+  }
+ ],
+ "components": [
+  {
+   "name": "sim-world",
+   "model": "viam-labs:isaac-sim:world",
+   "type": "generic",
+   "attributes": {
+    "headless": true,
+    "livestream": false,
+    "usd_stage": "${packages.archive.conveyor-tray-packing-assets}/cell.usda",
+    "physics_dt": 0.008333333333333333,
+    "rendering_dt": 0.06666666666666667,
+    "real_time": true,
+    "camera_idle_sec": 0.5,
+    "render_quality": "default",
+    "world_state_store": "",
+    "props": [
+     {
+      "type": "usd",
+      "name": "p00",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_0.usda",
+      "position": [
+       -1.0,
+       -5.0,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p01",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_1.usda",
+      "position": [
+       -0.91,
+       -5.0,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p02",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_2.usda",
+      "position": [
+       -0.82,
+       -5.0,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p03",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_3.usda",
+      "position": [
+       -0.73,
+       -5.0,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p04",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_4.usda",
+      "position": [
+       -0.64,
+       -5.0,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p05",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_5.usda",
+      "position": [
+       -0.55,
+       -5.0,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p06",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_6.usda",
+      "position": [
+       -0.46,
+       -5.0,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p07",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_7.usda",
+      "position": [
+       -0.37,
+       -5.0,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p08",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_0.usda",
+      "position": [
+       -0.28,
+       -5.0,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p09",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_1.usda",
+      "position": [
+       -0.19,
+       -5.0,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p10",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_2.usda",
+      "position": [
+       -0.1,
+       -5.0,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p11",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_3.usda",
+      "position": [
+       -0.01,
+       -5.0,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p12",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_4.usda",
+      "position": [
+       0.08,
+       -5.0,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p13",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_5.usda",
+      "position": [
+       0.17,
+       -5.0,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p14",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_6.usda",
+      "position": [
+       0.26,
+       -5.0,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p15",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_7.usda",
+      "position": [
+       0.35,
+       -5.0,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p16",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_0.usda",
+      "position": [
+       -1.0,
+       -5.07,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p17",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_1.usda",
+      "position": [
+       -0.91,
+       -5.07,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p18",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_2.usda",
+      "position": [
+       -0.82,
+       -5.07,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p19",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_3.usda",
+      "position": [
+       -0.73,
+       -5.07,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p20",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_4.usda",
+      "position": [
+       -0.64,
+       -5.07,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p21",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_5.usda",
+      "position": [
+       -0.55,
+       -5.07,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p22",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_6.usda",
+      "position": [
+       -0.46,
+       -5.07,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p23",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_7.usda",
+      "position": [
+       -0.37,
+       -5.07,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p24",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_0.usda",
+      "position": [
+       -0.28,
+       -5.07,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p25",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_1.usda",
+      "position": [
+       -0.19,
+       -5.07,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p26",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_2.usda",
+      "position": [
+       -0.1,
+       -5.07,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p27",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_3.usda",
+      "position": [
+       -0.01,
+       -5.07,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p28",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_4.usda",
+      "position": [
+       0.08,
+       -5.07,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p29",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_5.usda",
+      "position": [
+       0.17,
+       -5.07,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p30",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_6.usda",
+      "position": [
+       0.26,
+       -5.07,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p31",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_7.usda",
+      "position": [
+       0.35,
+       -5.07,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p32",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_0.usda",
+      "position": [
+       -1.0,
+       -5.14,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p33",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_1.usda",
+      "position": [
+       -0.91,
+       -5.14,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p34",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_2.usda",
+      "position": [
+       -0.82,
+       -5.14,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p35",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_3.usda",
+      "position": [
+       -0.73,
+       -5.14,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p36",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_4.usda",
+      "position": [
+       -0.64,
+       -5.14,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p37",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_5.usda",
+      "position": [
+       -0.55,
+       -5.14,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p38",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_6.usda",
+      "position": [
+       -0.46,
+       -5.14,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p39",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_7.usda",
+      "position": [
+       -0.37,
+       -5.14,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p40",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_0.usda",
+      "position": [
+       -0.28,
+       -5.14,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p41",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_1.usda",
+      "position": [
+       -0.19,
+       -5.14,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p42",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_2.usda",
+      "position": [
+       -0.1,
+       -5.14,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p43",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_3.usda",
+      "position": [
+       -0.01,
+       -5.14,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p44",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_4.usda",
+      "position": [
+       0.08,
+       -5.14,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p45",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_5.usda",
+      "position": [
+       0.17,
+       -5.14,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p46",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_6.usda",
+      "position": [
+       0.26,
+       -5.14,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p47",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_7.usda",
+      "position": [
+       0.35,
+       -5.14,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p48",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_0.usda",
+      "position": [
+       -1.0,
+       -5.21,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p49",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_1.usda",
+      "position": [
+       -0.91,
+       -5.21,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p50",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_2.usda",
+      "position": [
+       -0.82,
+       -5.21,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p51",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_3.usda",
+      "position": [
+       -0.73,
+       -5.21,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p52",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_4.usda",
+      "position": [
+       -0.64,
+       -5.21,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p53",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_5.usda",
+      "position": [
+       -0.55,
+       -5.21,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p54",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_6.usda",
+      "position": [
+       -0.46,
+       -5.21,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p55",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_7.usda",
+      "position": [
+       -0.37,
+       -5.21,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p56",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_0.usda",
+      "position": [
+       -0.28,
+       -5.21,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p57",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_1.usda",
+      "position": [
+       -0.19,
+       -5.21,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p58",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_2.usda",
+      "position": [
+       -0.1,
+       -5.21,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p59",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_3.usda",
+      "position": [
+       -0.01,
+       -5.21,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p60",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_4.usda",
+      "position": [
+       0.08,
+       -5.21,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p61",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_5.usda",
+      "position": [
+       0.17,
+       -5.21,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p62",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_6.usda",
+      "position": [
+       0.26,
+       -5.21,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p63",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_7.usda",
+      "position": [
+       0.35,
+       -5.21,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p64",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_0.usda",
+      "position": [
+       -1.0,
+       -5.28,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p65",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_1.usda",
+      "position": [
+       -0.91,
+       -5.28,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p66",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_2.usda",
+      "position": [
+       -0.82,
+       -5.28,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p67",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_3.usda",
+      "position": [
+       -0.73,
+       -5.28,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p68",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_4.usda",
+      "position": [
+       -0.64,
+       -5.28,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p69",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_5.usda",
+      "position": [
+       -0.55,
+       -5.28,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p70",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_6.usda",
+      "position": [
+       -0.46,
+       -5.28,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p71",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_7.usda",
+      "position": [
+       -0.37,
+       -5.28,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p72",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_0.usda",
+      "position": [
+       -0.28,
+       -5.28,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p73",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_1.usda",
+      "position": [
+       -0.19,
+       -5.28,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p74",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_2.usda",
+      "position": [
+       -0.1,
+       -5.28,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p75",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_3.usda",
+      "position": [
+       -0.01,
+       -5.28,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p76",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_4.usda",
+      "position": [
+       0.08,
+       -5.28,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p77",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_5.usda",
+      "position": [
+       0.17,
+       -5.28,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p78",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_6.usda",
+      "position": [
+       0.26,
+       -5.28,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p79",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_7.usda",
+      "position": [
+       0.35,
+       -5.28,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p80",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_0.usda",
+      "position": [
+       -1.0,
+       -5.35,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p81",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_1.usda",
+      "position": [
+       -0.91,
+       -5.35,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p82",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_2.usda",
+      "position": [
+       -0.82,
+       -5.35,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p83",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_3.usda",
+      "position": [
+       -0.73,
+       -5.35,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p84",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_4.usda",
+      "position": [
+       -0.64,
+       -5.35,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p85",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_5.usda",
+      "position": [
+       -0.55,
+       -5.35,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p86",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_6.usda",
+      "position": [
+       -0.46,
+       -5.35,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p87",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_7.usda",
+      "position": [
+       -0.37,
+       -5.35,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p88",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_0.usda",
+      "position": [
+       -0.28,
+       -5.35,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p89",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_1.usda",
+      "position": [
+       -0.19,
+       -5.35,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p90",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_2.usda",
+      "position": [
+       -0.1,
+       -5.35,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p91",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_3.usda",
+      "position": [
+       -0.01,
+       -5.35,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p92",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_4.usda",
+      "position": [
+       0.08,
+       -5.35,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p93",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_5.usda",
+      "position": [
+       0.17,
+       -5.35,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p94",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_6.usda",
+      "position": [
+       0.26,
+       -5.35,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "p95",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/part_7.usda",
+      "position": [
+       0.35,
+       -5.35,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "t0",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/tray.usda",
+      "position": [
+       -1.0,
+       -5.8,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "t1",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/tray.usda",
+      "position": [
+       -0.64,
+       -5.8,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "t2",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/tray.usda",
+      "position": [
+       -0.28,
+       -5.8,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "t3",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/tray.usda",
+      "position": [
+       0.08,
+       -5.8,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "t4",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/tray.usda",
+      "position": [
+       0.44,
+       -5.8,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "t5",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/tray.usda",
+      "position": [
+       -1.0,
+       -5.96,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "t6",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/tray.usda",
+      "position": [
+       -0.64,
+       -5.96,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "t7",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/tray.usda",
+      "position": [
+       -0.28,
+       -5.96,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "t8",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/tray.usda",
+      "position": [
+       0.08,
+       -5.96,
+       0.002
+      ]
+     },
+     {
+      "type": "usd",
+      "name": "t9",
+      "usd_path": "${packages.archive.conveyor-tray-packing-assets}/tray.usda",
+      "position": [
+       0.44,
+       -5.96,
+       0.002
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "infeed-eye",
+   "model": "viam-labs:isaac-sim:photo_eye",
+   "type": "sensor",
+   "frame": {
+    "parent": "world",
+    "translation": {
+     "x": -1250.0,
+     "y": 0.0,
+     "z": 858.0
+    },
+    "orientation": {
+     "type": "ov_degrees",
+     "value": {
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "th": 90
+     }
+    }
+   },
+   "attributes": {
+    "world": "sim-world",
+    "range_m": 0.32
+   }
+  },
+  {
+   "name": "tray-eye",
+   "model": "viam-labs:isaac-sim:photo_eye",
+   "type": "sensor",
+   "frame": {
+    "parent": "world",
+    "translation": {
+     "x": 1250.0,
+     "y": -250.0,
+     "z": 800.0
+    },
+    "orientation": {
+     "type": "ov_degrees",
+     "value": {
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "th": 90
+     }
+    }
+   },
+   "attributes": {
+    "world": "sim-world",
+    "range_m": 0.24
+   }
+  },
+  {
+   "name": "packed-eye",
+   "model": "viam-labs:isaac-sim:photo_eye",
+   "type": "sensor",
+   "frame": {
+    "parent": "world",
+    "translation": {
+     "x": -840.0,
+     "y": -250.0,
+     "z": 800.0
+    },
+    "orientation": {
+     "type": "ov_degrees",
+     "value": {
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "th": 90
+     }
+    }
+   },
+   "attributes": {
+    "world": "sim-world",
+    "range_m": 0.24
+   }
+  },
+  {
+   "name": "infeed-camera",
+   "model": "viam-labs:isaac-sim:camera",
+   "type": "camera",
+   "frame": {
+    "parent": "world",
+    "translation": {
+     "x": -1250.0,
+     "y": 160.0,
+     "z": 1750.0
+    },
+    "orientation": {
+     "type": "quaternion",
+     "value": {
+      "w": 0,
+      "x": 1,
+      "y": 0,
+      "z": 0
+     }
+    }
+   },
+   "attributes": {
+    "world": "sim-world",
+    "width": 1920,
+    "height": 1200,
+    "fov_deg": 45.0
+   }
+  },
+  {
+   "name": "tray-camera",
+   "model": "viam-labs:isaac-sim:camera",
+   "type": "camera",
+   "frame": {
+    "parent": "world",
+    "translation": {
+     "x": 1250.0,
+     "y": -130.0,
+     "z": 1680.0
+    },
+    "orientation": {
+     "type": "quaternion",
+     "value": {
+      "w": 0,
+      "x": 1,
+      "y": 0,
+      "z": 0
+     }
+    }
+   },
+   "attributes": {
+    "world": "sim-world",
+    "width": 1920,
+    "height": 1200,
+    "fov_deg": 45.0
+   }
+  },
+  {
+   "name": "packed-camera",
+   "model": "viam-labs:isaac-sim:camera",
+   "type": "camera",
+   "frame": {
+    "parent": "world",
+    "translation": {
+     "x": -840.0,
+     "y": -130.0,
+     "z": 1680.0
+    },
+    "orientation": {
+     "type": "quaternion",
+     "value": {
+      "w": 0,
+      "x": 1,
+      "y": 0,
+      "z": 0
+     }
+    }
+   },
+   "attributes": {
+    "world": "sim-world",
+    "width": 1920,
+    "height": 1200,
+    "fov_deg": 45.0
+   }
+  },
+  {
+   "name": "overview-camera",
+   "model": "viam-labs:isaac-sim:camera",
+   "type": "camera",
+   "frame": {
+    "parent": "world",
+    "translation": {
+     "x": 2500.0,
+     "y": 2700.0,
+     "z": 2150.0
+    }
+   },
+   "attributes": {
+    "world": "sim-world",
+    "target": [
+     0.05,
+     -0.15,
+     0.95
+    ],
+    "width": 1280,
+    "height": 720,
+    "fov_deg": 50.0
+   }
+  },
+  {
+   "name": "close-camera",
+   "model": "viam-labs:isaac-sim:camera",
+   "type": "camera",
+   "frame": {
+    "parent": "world",
+    "translation": {
+     "x": 1250.0,
+     "y": 1050.0,
+     "z": 1450.0
+    }
+   },
+   "attributes": {
+    "world": "sim-world",
+    "target": [
+     0.35,
+     -0.02,
+     0.88
+    ],
+    "width": 1280,
+    "height": 720,
+    "fov_deg": 40.0
+   }
+  },
+  {
+   "name": "arm-upstream",
+   "model": "viam-labs:isaac-sim:arm",
+   "type": "arm",
+   "frame": {
+    "parent": "world",
+    "translation": {
+     "x": -450.0,
+     "y": -450.0,
+     "z": 1400.0
+    },
+    "orientation": {
+     "type": "quaternion",
+     "value": {
+      "w": 0,
+      "x": 1,
+      "y": 0,
+      "z": 0
+     }
+    }
+   },
+   "attributes": {
+    "world": "sim-world",
+    "asset": "ur5e",
+    "initial_joint_positions_deg": [
+     72.77,
+     64.0,
+     -132.49,
+     -21.51,
+     90.0,
+     17.23
+    ],
+    "max_joint_deg_s": 180
+   }
+  },
+  {
+   "name": "vacuum-upstream",
+   "model": "viam-labs:isaac-sim:gripper",
+   "type": "gripper",
+   "frame": {
+    "parent": "arm-upstream",
+    "translation": {
+     "x": 0,
+     "y": 0,
+     "z": 105.0
+    }
+   },
+   "attributes": {
+    "world": "sim-world",
+    "arm": "arm-upstream",
+    "asset": "suction",
+    "local_position": [
+     0,
+     0,
+     0
+    ],
+    "cup_radius_m": 0.012,
+    "cup_height_m": 0.105,
+    "reach_m": 0.004,
+    "suction_backend": "weld"
+   }
+  },
+  {
+   "name": "arm-downstream",
+   "model": "viam-labs:isaac-sim:arm",
+   "type": "arm",
+   "frame": {
+    "parent": "world",
+    "translation": {
+     "x": 450.0,
+     "y": -450.0,
+     "z": 1400.0
+    },
+    "orientation": {
+     "type": "quaternion",
+     "value": {
+      "w": 0,
+      "x": 1,
+      "y": 0,
+      "z": 0
+     }
+    }
+   },
+   "attributes": {
+    "world": "sim-world",
+    "asset": "ur5e",
+    "initial_joint_positions_deg": [
+     72.77,
+     64.0,
+     -132.49,
+     -21.51,
+     90.0,
+     17.23
+    ],
+    "max_joint_deg_s": 180
+   }
+  },
+  {
+   "name": "vacuum-downstream",
+   "model": "viam-labs:isaac-sim:gripper",
+   "type": "gripper",
+   "frame": {
+    "parent": "arm-downstream",
+    "translation": {
+     "x": 0,
+     "y": 0,
+     "z": 105.0
+    }
+   },
+   "attributes": {
+    "world": "sim-world",
+    "arm": "arm-downstream",
+    "asset": "suction",
+    "local_position": [
+     0,
+     0,
+     0
+    ],
+    "cup_radius_m": 0.012,
+    "cup_height_m": 0.105,
+    "reach_m": 0.004,
+    "suction_backend": "weld"
+   }
+  }
+ ],
+ "services": []
+}
